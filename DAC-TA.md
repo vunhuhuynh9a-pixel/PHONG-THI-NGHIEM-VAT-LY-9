@@ -139,3 +139,10 @@ Biển Quy Nhơn, Kỳ Co – Eo Gió, ngư dân và nghề lưới, hồ nuôi 
 | Ngày | Phiên | Việc đã làm | Việc tiếp theo |
 |---|---|---|---|
 | 30/12/2026 | Phiên 0 | Viết đặc tả | Phiên Sản phẩm: làm khung chung + A1, A2 |
+| 30/12/2026 | Phiên 1 | Khung chung: trang chủ, phiếu tự chấm (chọn, điền số, kéo thả, gợi ý 3 mức), trợ lí Hải Đăng (gợi ý soạn sẵn + máy chủ AI), lưu và gửi kết quả, trang giáo viên + CSV, chạy khi mất mạng, `may-chu.gs`, bộ kiểm thử. **A1 Khúc xạ ánh sáng** xong, chờ thầy duyệt. Công thức chốt theo KNTT: sin i / sin r = n₂₁ = n₂/n₁; n = c/v; thuỷ tinh 1,5; nước 4/3 (hiện 1,33). | Thầy duyệt A1 → làm A2 Phản xạ toàn phần. Còn chờ: thử máy chủ với tài khoản Google và khoá Gemini thật; đối chiếu Bảng chiết suất trong SGK giấy; nhờ cô dạy KHTN 9 đọc lại 10 câu phiếu A1. |
+
+### Ghi chú cho phiên sau
+- Thêm một phòng: tạo `quang/aN-….js` gọi `Khung.dangKi({...})` theo mẫu `a1-khuc-xa.js`; thêm thẻ script vào `index.html`; thêm tệp vào `TEP` và tăng `PHIEN_BAN` trong `sw.js`; thêm mục kiến thức vào `KIEN_THUC` trong `may-chu/may-chu.gs`.
+- Bài tập số liệu riêng được sinh bằng code (cùng hạt giống ra cùng đề, đáp án chắc chắn đúng), không nhờ AI sinh.
+- Kí hiệu góc tới hạn ở A2: kiểm lại SGK viết i_th hay cách khác trước khi đưa lên giao diện.
+- Chạy kiểm thử trước khi gửi duyệt: `node kiem-thu/kiem-thu.js` và `node kiem-thu/giao-dien.js [thư mục ảnh]`.

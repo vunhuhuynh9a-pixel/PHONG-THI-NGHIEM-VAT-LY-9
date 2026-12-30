@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trang giáo viên | Phòng thí nghiệm Vật lý 9 ảo</title>
+<link rel="icon" href="chung/bieu-tuong.svg" type="image/svg+xml">
+<link rel="stylesheet" href="chung/giao-dien.css">
+<style>
+.gv{max-width:1160px;margin:0 auto;padding:22px 20px 60px}.gv h2{margin:1.5em 0 .5em;font-size:1.35rem}
+.loc{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end}.loc label{font-weight:600;font-size:.94rem}
+.loc input,.loc select{display:block;border:2px solid var(--vien);border-radius:10px;padding:.45em .7em;min-height:46px;background:#fff;font:inherit;font-weight:400;margin-top:3px}
+.cuon{overflow-x:auto;background:#fff}.cuon th,.cuon td{white-space:nowrap;padding:.5em .8em}.cuon select{font:inherit;min-height:40px;border:1.5px solid var(--vien);border-radius:8px;background:#fff}
+</style>
+</head>
+<body>
+<header class="dau-phong" style="padding:8px 16px"><a href="index.html" class="nut-tron" aria-label="Về trang chủ">‹</a><h1>Trang giáo viên</h1></header>
+<main class="gv">
+  <p id="tinh-trang"></p>
+  <form id="tai" class="loc"><label>Mã giáo viên<input id="ma" type="password" autocomplete="off"></label><button class="nut nut-chinh" type="submit">Tải kết quả từ Google Sheet</button></form>
+  <h2>Lọc</h2>
+  <div class="loc">
+    <label>Lớp<select id="loc-lop"></select></label><label>Phòng thí nghiệm<select id="loc-phong"></select></label>
+    <label>Từ ngày<input id="tu" type="date"></label><label>Đến ngày<input id="den" type="date"></label>
+    <button class="nut nut-chinh" type="button" id="xuat">Xuất CSV</button>
+  </div>
+  <h2>Tổng hợp theo lớp</h2>
+  <p class="ghi-chu">Chọn nhóm so sánh cho từng lớp. Lựa chọn này lưu trên máy và có trong tệp CSV. Muốn so sánh trước và sau tác động, lọc theo ngày rồi xuất hai lần.</p>
+  <div class="cuon" id="tong"></div>
+  <h2>Từng phiếu</h2>
+  <div class="cuon" id="chi-tiet"></div>
+</main>
+<script src="chung/cau-hinh.js"></script>
+<script src="chung/tien-ich.js"></script>
+<script src="chung/luu-ket-qua.js"></script>
+<script src="chung/giao-vien.js"></script>
+</body>
+</html>
